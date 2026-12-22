@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Récupérer le code
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Vérifier la présence d'index.html
         run: test -f index.html
