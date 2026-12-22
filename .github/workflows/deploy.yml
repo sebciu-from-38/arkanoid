@@ -18,9 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le code
-        uses: actions/checkout@v4
-        with:
-          ref: main
+        run: git clone --depth 1 --branch main https://github.com/${{ github.repository }}.git
 
       - name: Vérifier la présence d'index.html
         run: test -f index.html
